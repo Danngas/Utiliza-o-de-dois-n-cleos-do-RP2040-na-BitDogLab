@@ -1,0 +1,1 @@
+# Utiliza-o-de-dois-n-cleos-do-RP2040-na-BitDogLab
